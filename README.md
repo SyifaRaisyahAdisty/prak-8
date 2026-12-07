@@ -2,5 +2,6 @@
 <img width="1280" height="800" alt="tgs 1" src="https://github.com/user-attachments/assets/21aee27c-0b28-40e0-81e7-d89d5b7867b1" />
 
 2. Buat sebuah fungsi pada script confirm.sh yang memberikan konfirmasi jawaban Yes, No atau Continue. Jika jawaban Yes, maka beri nilai balik 0, No = 1 dan Continue = 2. Modifikasi kerangka program berikut untuk memenuhi permintaan tersebut.  #!/bin/sh   # Confirm whether we really want to run this service confirm() { local YES=”Y”    local NO=”N”    local CONT=”C”   while :   do   echo –n “(Y)es/(N)o/(C)ontinue? {Y] “   read answer   answer=`echo “$answer” | tr ‘[a-z]’ ‘[A-Z]’` if [ “$answer” = “” –0 “$answer” = $YES ]   then   return 0 elif …. Then return 2 elif then return 1 fi done } Test fungsi diatas dengan program berikut : $nano testp.sh confirm.sh confirm   if [ $? –eq 0 ]  then   echo “Jawaban YES OK” elif [ $? =eq 1 ]   then   echo “Jawaban NO” else echo “Jawaban CONTINUE”  fi Perhatikan baris pertama, adalah loading dari fungsi confirm yang terdapat di script confirm.sh. Setelah eksekusi script tersebut, maka fungsi confirm dapat digunakan.
-<img width="1280" height="800" alt="tgs 2" src="https://github.com/user-attachments/assets/faffcbd2-b8ec-408d-b36e-e430cb8a1ca6" />
-<img width="1280" height="800" alt="tgs 2" src="https://github.com/user-attachments/assets/51bf97f7-4763-46c2-9c2f-8461f1c20ab2" />
+<img width="1280" height="228" alt="tugas 2" src="https://github.com/user-attachments/assets/737f7236-8a13-412f-b91f-3889d920b0b6" />
+<img width="1280" height="80" alt="tugas 2" src="https://github.com/user-attachments/assets/25165e8b-43e5-45ff-b67e-0d7a0057f3bc" />
+
